@@ -18,9 +18,9 @@ Proyek ini adalah pengembangan lanjutan aplikasi **Bengkelin** (React + Vite Fro
 ## Ringkasan Pekerjaan Pekan 12
 
 1. **Ekstraksi & Kontrak Fungsi Murni (`frontend/src/utils/servisUtils.js`)**
-   - `formatRupiah(nilai)` — memformat angka ke mata uang IDR secara aman (fallback ke `Rp 0` untuk input tidak valid).
-   - `validasiFormServis(data)` — memvalidasi field wajib, biaya non-negatif, dan menormalkan spasi serta plat nomor kapital.
-   - `filterDaftarServis(daftarServis, filterAktif, kataKunci)` — memfilter daftar servis berdasarkan kategori dan kata kunci tanpa memutasi data asli.
+   - `formatRupiah(nilai)`, memformat angka ke mata uang IDR secara aman (fallback ke `Rp 0` untuk input tidak valid).
+   - `validasiFormServis(data)`, memvalidasi field wajib, biaya non-negatif, dan menormalkan spasi serta plat nomor kapital.
+   - `filterDaftarServis(daftarServis, filterAktif, kataKunci)`, memfilter daftar servis berdasarkan kategori dan kata kunci tanpa memutasi data asli.
 2. **Unit Testing dengan Vitest (`frontend/src/utils/servisUtils.test.js`)**
    - Total **12 test case** (4 per fungsi) dengan pola **Arrange-Act-Assert**, mencakup *happy path*, *edge case*, dan input tidak valid.
    - Seluruh **12 test lulus** (`npm test`).
@@ -67,10 +67,10 @@ Laporan lengkap (kontrak fungsi, hasil unit test, perbandingan Lighthouse Before
 
 ### Screenshot Tahapan (`docs/screenshots/`)
 
-| Tahapan | Screenshot |
-| --- | --- |
-| Hasil Unit Test Vitest (12/12 Passed) | ![Vitest](docs/screenshots/01_vitest_unit_test.png) |
+| Tahapan                   | Screenshot                                                      |
+| ------------------------- | --------------------------------------------------------------- |
+|                           |                                                                 |
 | Audit Lighthouse (Before) | ![Lighthouse Before](docs/screenshots/02_lighthouse_before.png) |
-| Audit Lighthouse (After) | ![Lighthouse After](docs/screenshots/03_lighthouse_after.png) |
-| Tampilan Desktop | ![Desktop](docs/screenshots/04_desktop_bengkelin_week12.png) |
-| Tampilan Mobile | ![Mobile](docs/screenshots/05_mobile_bengkelin_week12.png) |
+| Audit Lighthouse (After)  | ![Lighthouse After](docs/screenshots/03_lighthouse_after.png)   |
+| Tampilan Desktop          | ![Desktop](docs/screenshots/04_desktop_bengkelin_week12.png)    |
+| Tampilan Mobile           | ![Mobile](docs/screenshots/05_mobile_bengkelin_week12.png)      |
