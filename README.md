@@ -69,7 +69,7 @@ Laporan lengkap (kontrak fungsi, hasil unit test, perbandingan Lighthouse Before
 
 | Tahapan                   | Screenshot                                                      |
 | ------------------------- | --------------------------------------------------------------- |
-|                           |                                                                 |
+| Hasil Unit Test Vitest (12/12 Passed) | ![Vitest](docs/screenshots/01_vitest_unit_test.jpg) |
 | Audit Lighthouse (Before) | ![Lighthouse Before](docs/screenshots/02_lighthouse_before.png) |
 | Audit Lighthouse (After)  | ![Lighthouse After](docs/screenshots/03_lighthouse_after.png)   |
 | Tampilan Desktop          | ![Desktop](docs/screenshots/04_desktop_bengkelin_week12.png)    |
